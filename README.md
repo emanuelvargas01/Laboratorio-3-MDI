@@ -1,4 +1,4 @@
-# Laboratorio #3 Ejercicio 2- Juego de Craps
+# Laboratorio #3 Ejercicio 3- MDI CONTAINER
 **Fecha:** [14/09/2026]
 
 ## Contenido del Repositorio
